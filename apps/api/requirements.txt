@@ -1,0 +1,41 @@
+# ── Web framework ──────────────────────────────────────────────────────────
+fastapi
+uvicorn[standard]
+
+# ── Settings & environment ─────────────────────────────────────────────────
+pydantic-settings
+python-dotenv
+
+# ── Database ───────────────────────────────────────────────────────────────
+sqlalchemy[asyncio]
+asyncpg
+alembic
+
+# ── AI / LLM ──────────────────────────────────────────────────────────────
+langchain
+langchain-openai
+langchain-community
+openai
+
+# ── Vector store ───────────────────────────────────────────────────────────
+chromadb
+
+# ── Document processing ────────────────────────────────────────────────────
+pypdf
+pymupdf
+pytesseract
+Pillow
+pdf2image
+
+# ── File uploads & auth ────────────────────────────────────────────────────
+python-multipart
+supabase
+
+# ── Caching & rate limiting ────────────────────────────────────────────────
+redis
+slowapi
+
+# ── Testing ────────────────────────────────────────────────────────────────
+pytest
+pytest-asyncio
+httpx
